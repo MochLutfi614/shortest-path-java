@@ -335,6 +335,7 @@ def main():
     )
     inject_css()
     render_header()
+    render_team()
 
     graph = build_graph(ROAD_DISTANCES_KM)
     city_list = list(CITIES.keys())
@@ -388,7 +389,6 @@ def main():
         render_results(graph, *result)
 
     render_data_source(graph)
-    render_team()
     st.markdown(
         '<p class="note" style="text-align:center;margin-top:24px;">'
         "Industrial Engineering · Linear Algebra Project</p>",
