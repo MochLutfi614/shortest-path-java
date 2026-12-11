@@ -308,6 +308,25 @@ depending on the exact start point and path.
 # ---------------------------------------------------------------------------
 # 5. MAIN
 # ---------------------------------------------------------------------------
+# ---------------------------------------------------------------------------
+# TEAM
+# ---------------------------------------------------------------------------
+TEAM_MEMBERS = [
+    {"name": "Mochamad Lutfi", "nim": "004202500104", "role": "Web Developer"},
+    {"name": "Hammam Mujahid", "nim": "004202500013", "role": "Reporter"},
+]
+
+
+def render_team():
+    st.markdown("### 👥 Our Team — Group 5 · Class 1")
+    cols = st.columns(len(TEAM_MEMBERS))
+    for col, m in zip(cols, TEAM_MEMBERS):
+        col.markdown(
+            f'<div class="card"><div class="label">{m["role"]}</div>'
+            f'<div class="value" style="font-size:1.1rem;">{m["name"]}</div>'
+            f'<div class="note">NIM {m["nim"]}</div></div>',
+            unsafe_allow_html=True,
+        )
 def main():
     st.set_page_config(
         page_title="Shortest Path – Java Island",
@@ -369,6 +388,7 @@ def main():
         render_results(graph, *result)
 
     render_data_source(graph)
+    render_team()
     st.markdown(
         '<p class="note" style="text-align:center;margin-top:24px;">'
         "Industrial Engineering · Linear Algebra Project</p>",
