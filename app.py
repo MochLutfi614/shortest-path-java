@@ -334,8 +334,8 @@ def main():
         layout="wide",
     )
     inject_css()
-    render_header()
     render_team()
+    render_header()
 
     graph = build_graph(ROAD_DISTANCES_KM)
     city_list = list(CITIES.keys())
