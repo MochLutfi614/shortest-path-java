@@ -27,26 +27,27 @@ CITIES = {
     "Banyuwangi": (-8.2192, 114.3691),
 }
 
-# Road distances (km) between cities for commonly used direct road segments
-# (toll roads / national roads). Values are rounded driving distances commonly
-# referenced on Google Maps and national road network maps.
-# These are rounded estimates, not official survey data.
+# Road distances (km) between cities for direct road segments, rounded to the
+# nearest km. Most segments were checked against driving-distance estimates on
+# Rome2rio (accessed 11 Dec 2026). Segments Bandung-Cirebon, Bandung-Yogyakarta,
+# Cirebon-Yogyakarta, Solo-Malang and Malang-Banyuwangi are still estimates and
+# should be verified on Google Maps.
 ROAD_DISTANCES_KM = [
     ("Jakarta", "Bogor", 60),
     ("Jakarta", "Bandung", 150),
-    ("Jakarta", "Cirebon", 258),
+    ("Jakarta", "Cirebon", 211),
     ("Bogor", "Bandung", 120),
     ("Bandung", "Cirebon", 130),
     ("Bandung", "Yogyakarta", 430),
-    ("Cirebon", "Semarang", 245),
+    ("Cirebon", "Semarang", 229),
     ("Cirebon", "Yogyakarta", 340),
     ("Semarang", "Yogyakarta", 120),
     ("Semarang", "Solo", 100),
-    ("Semarang", "Surabaya", 350),
+    ("Semarang", "Surabaya", 294),
     ("Yogyakarta", "Solo", 65),
     ("Solo", "Surabaya", 260),
     ("Solo", "Malang", 290),
-    ("Surabaya", "Malang", 95),
+    ("Surabaya", "Malang", 86),
     ("Surabaya", "Banyuwangi", 300),
     ("Malang", "Banyuwangi", 285),
 ]
