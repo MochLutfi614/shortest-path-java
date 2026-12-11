@@ -284,11 +284,18 @@ def render_data_source(graph):
 nodes, and direct inter-city road segments are edges weighted by distance (km).
 Routes are found with Dijkstra's algorithm (priority queue / `heapq`).
 
-**Data source.** Segment distances are road distances (toll and national roads)
-commonly referenced from Google Maps and national road network maps, rounded to
-the nearest km. They are estimates and may differ by a few km from official
-figures depending on the exact start point and path. For reports, state the date
-the data was checked and re-verify each segment on Google Maps.
+**Data source.** Segment distances are road (driving) distances between city
+centers, rounded to the nearest km. Most were checked against driving-distance
+estimates on Rome2rio (accessed 11 December 2026). Five segments are still
+estimates pending verification on Google Maps. Values may differ by a few km
+depending on the exact start point and path.
+
+**References**
+
+1. Rome2rio. Driving distance between cities in Java. https://www.rome2rio.com (accessed 11 December 2026).
+2. Trip.com. Surabaya ke Banyuwangi: Panduan Rute, Transportasi, dan Tips Perjalanan. https://id.trip.com/guide/transport/surabaya-ke-banyuwangi.html (accessed 11 December 2026).
+3. Awalloedin, N., Gata, W., & Qomariyah, N. (2022). Algoritma Dijkstra dalam Penentuan Rute Terpendek pada Jalan Raya Antar Kota Jakarta–Tangerang. JUST IT: Jurnal Sistem Informasi, Teknologi Informatika dan Komputer, 13(1), 8–13. https://jurnal.umj.ac.id/index.php/just-it/article/download/8327/7937
+4. Universitas Jember (2023). Implementasi Algoritma Dijkstra dalam Menentukan Rute Terpendek Jalan Antar Kota di Wilayah Jawa Timur Berbasis Website (Skripsi). https://repository.unej.ac.id/handle/123456789/122755
             """
         )
         rows = [
