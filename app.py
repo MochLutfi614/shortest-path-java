@@ -282,10 +282,10 @@ def build_map(edge_km, path=None, geometry=None, show_network=False):
         for (a, b), km in edge_km.items():
             folium.PolyLine(
                 [CITIES[a], CITIES[b]],
-                color=GREY,
-                weight=1.5,
-                opacity=0.6,
-                dash_array="5",
+                color="#6B7280",
+                weight=2.5,
+                opacity=0.9,
+                dash_array="6",
                 tooltip=f"{a} – {b}: {km} km",
             ).add_to(m)
 
@@ -561,7 +561,7 @@ def main():
             use_container_width=True,
             height=560,
             returned_objects=[],
-            key="map",
+            key=f"map_{show_network}_{'-'.join(path) if path else 'none'}",
         )
         if path and not geometry:
             st.warning("The road geometry could not be loaded, so only the cities are shown.")
