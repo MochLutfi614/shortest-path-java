@@ -495,6 +495,7 @@ def main():
         layout="wide",
     )
     inject_css()
+    render_team()
     render_header()
 
     try:
@@ -569,7 +570,6 @@ def main():
         render_results(graph, *result)
 
     render_data_source(edge_km)
-    render_team()
     st.markdown(
         '<p class="note" style="text-align:center;margin-top:24px;">'
         "Industrial Engineering · Linear Algebra Project</p>",
